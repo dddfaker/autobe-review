@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoBE Expert Review</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-title" id="brandTitle">AutoBE 专家盲评</span>
+      <span class="brand-meta" id="raterInfo"></span>
+      <span class="brand-meta" id="progressText"></span>
+    </div>
+    <div class="topbar-center" id="topbarCaseSlot"></div>
+    <div class="topbar-right">
+      <span class="save-indicator" id="saveStatus"></span>
+      <div class="lang-seg" id="langSeg" role="group" aria-label="Language switch">
+        <button type="button" class="lang-opt" data-lang="zh">中</button>
+        <button type="button" class="lang-opt" data-lang="en">英</button>
+        <button type="button" class="lang-opt" data-lang="bi">中英</button>
+      </div>
+      <button class="text-btn" id="openRubricBtn">评分标准</button>
+    </div>
+    <div class="topbar-progress" id="progressBar" style="width:0%"></div>
+  </header>
+
+  <main id="appRoot">
+    <div class="center-box">
+      <p style="color:#667085">Loading...</p>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="rubricModal">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <strong id="rubricModalTitle">评分标准</strong>
+        <button class="text-btn" id="closeRubricBtn">✕</button>
+      </div>
+      <div class="modal-body" id="rubricModalBody"></div>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
